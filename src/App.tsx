@@ -61,6 +61,11 @@ function App() {
       renderCanvas();
     });
 
+    socket.on("strokes:clear", () => {
+      strokes.current = [];
+      renderCanvas();
+    });
+
     socket.connect();
 
     return () => {
@@ -255,6 +260,7 @@ function App() {
           onClick={() => {
             strokes.current = [];
             renderCanvas();
+            socket.emit("strokes:clear", room.current);
           }}
         >
           Limpiar
