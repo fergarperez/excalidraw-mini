@@ -234,10 +234,16 @@ function App() {
           {strokeWidth}px
         </span>
         <div className="h-6 w-px bg-slate-200" />
-        <button className={toolBtn(tool === "pencil")} onClick={() => setTool("pencil")}>
+        <button
+          className={toolBtn(tool === "pencil")}
+          onClick={() => setTool("pencil")}
+        >
           Lápiz
         </button>
-        <button className={toolBtn(tool === "eraser")} onClick={() => setTool("eraser")}>
+        <button
+          className={toolBtn(tool === "eraser")}
+          onClick={() => setTool("eraser")}
+        >
           Borrador
         </button>
         <div className="h-6 w-px bg-slate-200" />
@@ -261,7 +267,7 @@ function App() {
         onMouseUp={handleMouseUp}
         onMouseLeave={handleMouseUp}
         ref={canvasRef}
-        className="cursor-crosshair rounded-2xl border border-slate-200 bg-white shadow-xl shadow-slate-300/50"
+        className={`${tool === "eraser" ? "cursor-cell" : "cursor-crosshair"} rounded-2xl border border-slate-200 bg-white shadow-xl shadow-slate-300/50`}
       />
     </div>
   );
