@@ -73,7 +73,7 @@ El sistema se divide en tres capas desacopladas entre cliente y servidor:
 
 ## 🚀 Puesta en Marcha (Local)
 
-1. **Clonar y arrancar el servidor WebSocket** desde el [repositorio del backend](https://github.com/TU_USUARIO/TU_REPO_BACKEND):
+1. **Clonar y arrancar el servidor WebSocket** desde el [Ver repositorio](https://github.com/fergarperez/excalidraw-mini-server):
 
 ```bash
 git clone [https://github.com/TU_USUARIO/TU_REPO_BACKEND.git](https://github.com/TU_USUARIO/TU_REPO_BACKEND.git)
