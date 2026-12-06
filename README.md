@@ -2,7 +2,7 @@
 
 Aplicación web de pizarra colaborativa infinita con soporte multiusuario y cursores en vivo, construida desde cero sobre **HTML5 Canvas** y **WebSockets** sin librerías externas de renderizado gráfico.
 
-🔗 **Repositorio del Backend (Servidor WebSockets):** [github.com/TU_USUARIO/TU_REPO_BACKEND](https://github.com/TU_USUARIO/TU_REPO_BACKEND)
+🔗 **Repositorio del Backend (Servidor WebSockets):** [github.com/TU_USUARIO/TU_REPO_BACKEND](https://github.com/fergarperez/excalidraw-mini-server)
 
 ---
 
